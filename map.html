@@ -1,8 +1,101 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Campus Map | Campus Life</title><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
-<body><a class="skip" href="#main">Skip to content</a>
-<!-- Shared header and navigation -->
-<header><div class="container py-3"><a class="brand" href="index.html">Campus Life</a><p class="mb-2">Grand View University student project</p><nav aria-label="Main navigation" class="nav flex-wrap"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="events.html">Events</a><a class="nav-link active" href="map.html" aria-current="page">Campus Map</a></nav></div></header>
-<!-- Main page feature -->
-<main id="main" class="container py-4" tabindex="-1"><h1>Campus map</h1><p>Explore the Grand View University area in Des Moines.</p><section class="panel mb-3"><h2>Interactive map</h2><!-- OpenStreetMap embedded map --> <iframe title="OpenStreetMap showing Grand View University area" src="https://www.openstreetmap.org/export/embed.html?bbox=-93.615%2C41.614%2C-93.598%2C41.625&amp;layer=mapnik" loading="lazy"></iframe><p class="mt-2"><a href="https://www.openstreetmap.org/?mlat=41.6195&amp;mlon=-93.607#map=16/41.6195/-93.607">Open full map</a> · © OpenStreetMap contributors</p></section><section class="panel"><h2>Find a campus location</h2><label for="building">Search locations</label><input id="building" class="form-control mb-3" type="search" placeholder="Try library"><p id="building-count" role="status"></p><ul id="locations"><li><a href="https://www.openstreetmap.org/search?query=Grand%20View%20University%20Library%20Des%20Moines">Library</a></li><li><a href="https://www.openstreetmap.org/search?query=Grand%20View%20University%20Student%20Center%20Des%20Moines">Student Center</a></li><li><a href="https://www.openstreetmap.org/search?query=Grand%20View%20University%20Des%20Moines">Main campus</a></li></ul></section></main>
-<footer class="container py-4 border-top">Campus Life Super App · Student MVP · Not an official university website</footer></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Campus Map | Campus Life</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Header and navigation -->
+    <header>
+        <div class="container py-3">
+            <a class="brand" href="index.html">Campus Life</a>
+            <p>Grand View University</p>
+
+            <nav class="nav flex-wrap" aria-label="Main navigation">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="events.html">Events</a>
+                <a class="nav-link active" href="map.html" aria-current="page">Campus Map</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Campus map -->
+    <main id="main" class="container py-4" tabindex="-1">
+        <h1>Campus Map</h1>
+        <p>Find important locations around Grand View University.</p>
+
+        <section class="panel mb-4">
+            <h2>Interactive Map</h2>
+            <p>Zoom in or move around the map to explore campus.</p>
+
+            <!-- OpenStreetMap -->
+            <iframe
+                title="Map of Grand View University area"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-93.615%2C41.614%2C-93.598%2C41.625&amp;layer=mapnik"
+                loading="lazy">
+            </iframe>
+
+            <p class="mt-3">
+                <a href="https://www.openstreetmap.org/search?query=Grand%20View%20University%20Des%20Moines">
+                    Open Full Map
+                </a>
+            </p>
+
+            <p class="small">Map data from OpenStreetMap contributors.</p>
+        </section>
+
+        <!-- Campus location search -->
+        <section class="panel">
+            <h2>Find a Campus Location</h2>
+
+            <label for="building">Search Locations</label>
+            <input id="building" class="form-control mb-3"
+                type="search" placeholder="Search for a building"
+                aria-describedby="map-help">
+
+            <p id="map-help">Select a location below to search for it on the map.</p>
+
+            <p id="building-count" role="status"></p>
+
+            <ul id="locations" class="list-group">
+                <li class="list-group-item">
+                    <a href="https://www.openstreetmap.org/search?query=Grand%20View%20University%20Library">
+                        Library
+                    </a>
+                </li>
+
+                <li class="list-group-item">
+                    <a href="https://www.openstreetmap.org/search?query=Grand%20View%20University%20Student%20Center">
+                        Student Center
+                    </a>
+                </li>
+
+                <li class="list-group-item">
+                    <a href="https://www.openstreetmap.org/search?query=Grand%20View%20University">
+                        Main Campus
+                    </a>
+                </li>
+
+                <li class="list-group-item">
+                    <a href="https://www.openstreetmap.org/search?query=Grand%20View%20University%20Wellness%20Center">
+                        Wellness Center
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="container py-4 border-top">
+        Campus Life Super App | Grand View University Student Project
+    </footer>
+</body>
+</html>
