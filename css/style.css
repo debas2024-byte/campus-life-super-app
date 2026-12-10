@@ -1,2 +1,139 @@
-/* Shared layout, colors and responsive styles */
-body{background:#f6f7f9;color:#222;font-family:system-ui,sans-serif}header{background:#871d35;color:white}.brand{font-size:1.65rem;font-weight:700;color:white;text-decoration:none}header .nav-link{color:white;border-radius:.3rem}header .nav-link.active{background:white;color:#76182e;font-weight:700}.panel{background:white;border:1px solid #d4d7db;border-radius:.5rem;padding:1.25rem}h2{font-size:1.3rem}h3{font-size:1.15rem}iframe{width:100%;height:360px;border:1px solid #bbb}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1769aa;outline-offset:3px}.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:white;color:black;padding:1rem;z-index:10}[hidden]{display:none!important}@media(max-width:600px){iframe{height:260px}.panel{padding:1rem}}
+
+/* Main page styling */
+body {
+    background-color: #f6f7f9;
+    color: #222;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Header and navigation */
+header {
+    background-color: #871d35;
+    color: white;
+}
+
+.brand {
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+header .nav-link {
+    color: white;
+    border-radius: 5px;
+}
+
+header .nav-link.active {
+    background-color: white;
+    color: #871d35;
+    font-weight: bold;
+}
+
+header .nav-link:hover {
+    background-color: white;
+    color: #871d35;
+}
+
+/* Content sections */
+.panel {
+    background-color: white;
+    border: 1px solid #d4d7db;
+    border-radius: 8px;
+    padding: 20px;
+    overflow-wrap: anywhere;
+}
+
+h1 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 22px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+/* Campus map */
+iframe {
+    width: 100%;
+    height: 360px;
+    border: 1px solid #bbb;
+}
+
+/* Accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #1769aa;
+    outline-offset: 3px;
+}
+
+header a:focus-visible {
+    outline-color: white;
+}
+
+.skip {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip:focus {
+    left: 10px;
+    top: 10px;
+    background-color: white;
+    color: black;
+    padding: 10px;
+    z-index: 10;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+    iframe {
+        height: 260px;
+    }
+
+    .panel {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    header .nav-link {
+        padding: 10px;
+    }
+
+    .btn {
+        width: 100%;
+        min-height: 44px;
+    }
+
+    .form-control,
+    .form-select {
+        min-height: 44px;
+    }
+}
