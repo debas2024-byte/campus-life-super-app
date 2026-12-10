@@ -1,16 +1,74 @@
+
 # Campus Life Super App
-A student MVP for Grand View University, providing weather, sample campus events, and a campus map.
 
-## Technologies
-HTML, CSS, Bootstrap, JavaScript, Open-Meteo API, OpenStreetMap embed.
+## Project Description
 
-## Setup and deployment
-Open index.html in a browser with internet access, or upload the project contents to a public GitHub repository. In Settings > Pages, deploy from main / (root).
+The Campus Life Super App is a website designed to help Grand View University students find useful campus information in one place. Students can check the local weather, view air quality, search for example campus events, and explore the campus map.
 
-## Features
-- Home: live weather and links.
-- Events: search and category filters for demonstration events.
-- Campus Map: embedded map and searchable location links.
+## Technologies Used
 
-## Future improvements
-Add verified campus events, precise building markers, a second direct API integration, and test accessibility across devices. The map is an embed, not a second direct JSON API integration.
+- HTML
+- CSS
+- Bootstrap
+- JavaScript
+- Open-Meteo Weather API
+- Open-Meteo Air Quality API
+- OpenStreetMap
+- Git and GitHub
+- GitHub Pages
+
+## Website Features
+
+### Home Page
+- Current weather in Des Moines
+- Local air quality information
+- Buttons to refresh API data
+- Quick links to other pages
+
+### Campus Events
+- Search for example campus events
+- Filter events by category
+- Clear search filters
+
+### Campus Map
+- Interactive campus map
+- Search for campus locations
+- Links to important campus buildings
+
+## Setup Instructions
+
+1. Download or clone the GitHub repository.
+2. Keep all files and folders in their original locations.
+3. Open index.html in a web browser.
+4. Make sure you have an internet connection for the APIs and map.
+
+## Deployment
+
+This website is deployed using GitHub Pages from the main branch.
+
+Website:
+https://debas2024-byte.github.io/campus-life-super-app/
+
+## Final Project Improvements
+
+- Added a second API for air quality.
+- Improved the mobile layout.
+- Improved JavaScript organization.
+- Added a clear filters button.
+- Improved API error handling.
+- Improved website navigation and accessibility.
+
+## Future Improvements
+
+- Add real campus event information.
+- Add more campus locations.
+- Add dining hall information.
+- Allow students to save favorite events.
+- Continue improving the website design.
+
+## Data Sources
+
+- Open-Meteo Weather API
+- Open-Meteo Air Quality API and CAMS
+- OpenStreetMap contributors
+
